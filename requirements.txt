@@ -1,0 +1,5 @@
+כדי להריץ את המחברת, יש להוריד אותה למחשב , ולאחר מכן להעלות את המחברת ל google colab
+יש להגדיר את סביבת ההרצה ב google colab באופן הבא: 
+Runtime type : Python 3 
+Hardware accelerator: CPU
+Runtime version : Latest
